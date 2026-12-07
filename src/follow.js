@@ -63,7 +63,7 @@ const LOG_MAX    = parseInt(process.env.FOLLOW_LOG_MAX) || 3000;
 const TOKEN_TTL_MS = 30 * 60_000; // link Start hết hạn sau 30 phút nếu chưa bấm
 // Link CSKH gắn vào nút dưới mỗi tin nhắn. Có mặc định để nút luôn hiện kể cả
 // khi chưa khai biến môi trường — AE888 thì set FOLLOW_CSKH_URL để đè lên.
-const CSKH_URL     = process.env.FOLLOW_CSKH_URL || "https://secure.livechatinc.com/licence/11801487/v2/open_chat.cgi";
+const CSKH_URL = process.env.FOLLOW_CSKH_URL || "https://t.me/cskhttae888";
 // Cooldown tra cứu chủ động — tránh khách bấm gửi dồn dập làm spam tin nhắn.
 const CHECK_COOLDOWN_MS = 10_000;
 // Khách đã bấm Start nhưng hối thúc chưa gửi được tin vào nhóm CS sau ngần
